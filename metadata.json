@@ -1,0 +1,6 @@
+{
+  "name": "Duskroom",
+  "description": "Minimalist professional photo and video editor with non-destructive grading, curves, film presets, RAW DNG support, camera, and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

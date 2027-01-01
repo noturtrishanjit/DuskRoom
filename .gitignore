@@ -1,8 +1,6 @@
 # Built application files
-*.apk
 *.aar
 *.ap_
-*.aab
 *.dex
 /build
 /app/build
@@ -44,7 +42,6 @@ google-services.json
 /app/google-services.json
 firebase-applet-config.json
 firebase-debug.log
-metadata.json
 
 # Logs & OS files
 *.log
