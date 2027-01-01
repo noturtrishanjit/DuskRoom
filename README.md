@@ -1,6 +1,8 @@
 <div align="center">
 
-# DUSKROOM
+<img src="docs/assets/duskroom-hero.jpg" alt="Duskroom — Shape the light. Keep the feeling." width="100%" />
+
+<br /><br />
 
 **Shape the light. Keep the feeling.**
 
@@ -9,6 +11,7 @@ A minimalist, offline-first professional photo and video editor for Android, bui
 ![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024%E2%80%9337)-1f2428?style=flat-square)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![3D LUTs](https://img.shields.io/badge/3D%20LUTs-.cube%202%E2%80%9365%C2%B3-D4A373?style=flat-square)
 ![Offline First](https://img.shields.io/badge/Privacy-100%25%20On--Device-2ea44f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
@@ -16,9 +19,37 @@ A minimalist, offline-first professional photo and video editor for Android, bui
 
 ---
 
-## Overview
+## Live Color Grading Preview
 
-**Duskroom** is a distraction-free mobile darkroom designed for photographers, filmmakers, and everyday creators who want precise, non-destructive color grading without cloud accounts, subscriptions, or broad media permissions. Every edit, preset, imported `.cube` 3D LUT, and saved project stays completely local on the device.
+Smooth before-and-after comparison demonstrating Duskroom's non-destructive film and cinema looks (*Portra 400*, *Cinema Teal*, and *Noir Classic*):
+
+<p align="center">
+  <img src="docs/assets/duskroom-color-demo.gif" alt="Duskroom Live Color Grading Demo — Original vs Portra 400, Cinema Teal, and Noir Classic" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Prefer the full-resolution MP4? <a href="docs/assets/duskroom-color-demo.mp4"><strong>Watch / Download <code>duskroom-color-demo.mp4</code> (960×540 H.264)</strong></a></sub>
+</p>
+
+---
+
+## Film & Cinema Looks
+
+<p align="center">
+  <img src="docs/assets/duskroom-grading-triptych.jpg" alt="Duskroom Color Grading Comparison — RAW Original, Portra Warm, and Cinema Teal" width="100%" />
+</p>
+
+Duskroom ships with **40 built-in film & cinema presets** across 10 curated categories plus support for custom user presets and standard Adobe / Iridas **`.cube` 3D Look-Up Tables**.
+
+---
+
+## Non-Destructive Pipeline
+
+<p align="center">
+  <img src="docs/assets/duskroom-pipeline.png" alt="Duskroom Non-Destructive Color Pipeline Diagram" width="100%" />
+</p>
+
+Every adjustment is stored as a serializable **Moshi / Room** recipe rather than overwriting your source image. Real-time **RGB, Luma, and Parade** histogram scopes sample directly downstream of the active grade—including imported `.cube` 3D LUTs.
 
 ---
 
@@ -43,7 +74,7 @@ A minimalist, offline-first professional photo and video editor for Android, bui
 - Per-LUT **0–100% intensity** blending, rename/delete management, real-time histogram feedback, and full-resolution export baking.
 
 ### 40 Built-In Film & Cinema Presets + Custom Presets
-- Curated presets across **Film, Cinematic, Portrait, Landscape, Street, Vintage, Monochrome, Warm, Cool, and Minimal** categories — including *Portra 400*, *Cinestill-inspired Cine 800T*, *Velvia 50*, *Kodachrome 64*, *Tri-X 400*, *HP5 Plus*, *Pro 400H*, *Gold 200*, *Superia 400*, *Bleach Bypass*, *Teal & Orange*, *Noir Classic*, and more.
+- Curated presets across **Film, Cinematic, Portrait, Landscape, Street, Vintage, Monochrome, Warm, Cool, and Minimal** categories — including *Portra 400*, *Cine 800T*, *Velvia 50*, *Kodachrome 64*, *Tri-X 400*, *HP5 Plus*, *Pro 400H*, *Gold 200*, *Superia 400*, *Bleach Bypass*, *Teal & Orange*, *Noir Classic*, and more.
 - Original vs. Graded preview inspection, intensity scaling, favorites, and saving/editing your own custom presets.
 
 ### Video Grading & Pro Camera
@@ -59,6 +90,10 @@ A minimalist, offline-first professional photo and video editor for Android, bui
 ---
 
 ## Privacy & Permissions
+
+<p align="center">
+  <img src="docs/assets/duskroom-studio-overview.jpg" alt="Duskroom Offline-First Darkroom Philosophy" width="100%" />
+</p>
 
 Duskroom is strictly **offline-first** — there are **no API keys**, **no cloud uploads**, **no accounts**, and **no analytics**.
 
@@ -110,6 +145,16 @@ app/src/main/java/com/example/
     ├── screens/                    # Library, Presets, Discover, Projects, Settings,
     │                               # PhotoEditor, LutPanel, EditorControls, VideoEditor, Camera
     └── theme/                      # Material 3 colors, typography & shapes
+
+docs/assets/
+├── duskroom-hero.jpg               # README hero banner (1280×720)
+├── duskroom-social-preview.png     # GitHub OpenGraph social preview (1280×640)
+├── duskroom-color-demo.gif         # Looping live grading showcase for README
+├── duskroom-color-demo.mp4         # Full-resolution H.264 grading demo video (960×540)
+├── duskroom-demo-poster.jpg        # Mid-wipe poster frame
+├── duskroom-grading-triptych.jpg   # 3-way look comparison (RAW / Portra / Cinema Teal)
+├── duskroom-pipeline.png           # Non-destructive color pipeline architecture diagram
+└── duskroom-studio-overview.jpg    # Offline-first darkroom editorial artwork
 ```
 
 ---
@@ -163,6 +208,8 @@ export KEY_PASSWORD=your_key_password
 ## Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for setup details, coding standards, and pull request guidelines.
+
+> **Tip for repo maintainers:** Upload `docs/assets/duskroom-social-preview.png` (`1280×640`) under **GitHub Repository Settings → General → Social preview** for a crisp link preview card when sharing the repo.
 
 ---
 
