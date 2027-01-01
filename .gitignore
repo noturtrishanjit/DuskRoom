@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+/build
+/app/build
+/captures
+.build-outputs/
+.android-preview/
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ IDEA
+*.iml
+/.idea/
+/local.properties
+local.properties
+
+# NDK / C++
+.externalNativeBuild/
+.cxx/
+
+# Signing keys & keystores (never commit)
+*.keystore
+*.jks
+debug.keystore
+debug.keystore.base64
+keystore.properties
+
+# Environment variables, API keys & local secrets
+.env
+.env.*
+secrets.properties
+*.pem
+*.p12
+
+# Cloud / Firebase / Platform configuration
+google-services.json
+/app/google-services.json
+firebase-applet-config.json
+firebase-debug.log
+metadata.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*~
+
